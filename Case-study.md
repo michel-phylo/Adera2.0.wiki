@@ -3,8 +3,8 @@
 In case the user needs to repurpose a drug for cardiovascular diseases from multiple sclerosis drugs, the best strategy is to look for medications that are known to target a pathway that is common between cardiovascular diseases and the diseases the user wants to purpose from.
 
 ## Tutorial
-1. Download the MSI installer for Windows, other versions for MAC and UBUNTU will be available soon.
-2. Click on the downloaded MSI installer, please make sure that you have Python, Java and Visual C++build tools already installed on your PC.
+1. Download the program for Windows from Github. Other versions for MAC and UBUNTU will be available soon.
+2. Please make sure that you have Python, Java and Visual C++build tools already installed on your PC.
 3. Once you click install, the program will install all the python needed dependencies. 
 4. Now you are set to start your repurposing journey. Click on the Adera icon
 5. Enter a query, for example, we can use "What are the drugs used to treat cardiovascular diseases".
